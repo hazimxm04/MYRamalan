@@ -488,7 +488,6 @@ The full file-by-file listing is in [docs/project_structure.md](docs/project_str
 - **Serving layer not finished:** the predictor and the chatbot's "what if" tool now use the same feature code as
   training, but the API lists only Johor, Negeri Sembilan and Melaka, and the drift check
   still reads older column names.
-- **No public demo at the moment:** run the dashboard locally (`streamlit run streamlit_app/Home.py`) or with Docker (see Quick start). The container runs the dashboard only; the hosted API is not deployed.
 - **Binary target only** (Harapan vs BN/PN); 1-vs-1 versus multi-corner contests are not modelled yet.
 - Only Johor and Neg Sembilan have held their 2026 elections, so those are the only two states with a real-election
   score. Selangor, Melaka and Perak have frozen forecasts that will be scored when they vote.
