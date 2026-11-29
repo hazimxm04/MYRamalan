@@ -518,15 +518,14 @@ The full file-by-file listing is in [docs/project_structure.md](docs/project_str
 ## Quick start
 
 ```bash
-git clone https://github.com/hazimxm04/GE-Insights-Prediction-Hub
-cd GE-Insights-Prediction-Hub
+git clone https://github.com/hazimxm04/MYRamalan
+cd MYRamalan
 
 pip install -r requirements.txt
 
 # Add your Groq API key to backend/.env (never commit it)
 # GROQ_API_KEY=your_key_here
 
-# Download election data (local copies; add --refresh after a new election)
 python scripts/download_data.py
 
 # Run the tests, including the no-leakage test
