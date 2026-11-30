@@ -116,6 +116,7 @@ export default function App() {
             <p className="muted small provenance">
               Source: <code>forecasts/{forecast.state.data.state}</code> in the repository. Checksum of the forecast file:{" "}
               <code>{forecast.state.data.csvSha256.slice(0, 12)}…</code>
+              {" · "}Loaded from {forecast.state.source === "api" ? "the live API" : "the saved data files"}.
             </p>
           </div>
         )}

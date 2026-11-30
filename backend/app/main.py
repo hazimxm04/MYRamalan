@@ -5,7 +5,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from backend.app.config import settings
-from backend.app.routes import predictions, analysis
+from backend.app.routes import predictions, analysis, forecasts
 
 # ── App setup ─────────────────────────────────────────────────────
 
@@ -37,6 +37,7 @@ app.add_middleware(
 
 app.include_router(predictions.router)
 app.include_router(analysis.router)
+app.include_router(forecasts.router)
 
 # ── Root endpoints ────────────────────────────────────────────────
 
@@ -54,6 +55,7 @@ async def root():
             "feature_imp":     "GET  /analysis/feature-importance/{state}",
             "ood_analysis":    "GET  /analysis/ood/{state}",
             "val_summary":     "GET  /analysis/validation-summary",
+            "forecasts":       "GET  /forecasts  and  GET /forecasts/{state}",
         }
     }
 

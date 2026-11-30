@@ -33,6 +33,9 @@ jobs:
       - run: npm run typecheck
       - run: npm test
       - run: npm run build
+        env:
+          # optional: set a repository variable API_URL (Settings > Secrets and variables > Actions > Variables)
+          VITE_API_URL: ${{ vars.API_URL }}
       - name: Upload site
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
