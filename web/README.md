@@ -4,7 +4,7 @@ A small static site that shows the **frozen forecasts** (Selangor, Melaka, Perak
 (sortable, searchable) and a chart of forecast seats by side next to the "same result as last time" rule.
 It is a second front end for the same project. The Python code, the models and the Streamlit app are not touched.
 
-Live site: _add the link here after the first deploy_ (`https://hazimxm04.github.io/MYRamalan/`)
+Live site: https://hazimxm04.github.io/MYRamalan/
 
 ## Run it
 
@@ -64,3 +64,4 @@ web/
 - Shows only the three frozen forecasts. Johor and Negeri Sembilan (already scored against real results) are not included yet.
 - No seat map yet. `data/processed/map_data.geojson` exists and is the natural next step.
 - The analyst agent is not in this app: it needs a server to keep the Groq key secret.
+- As it is still under development Phase 1, we will expand features in this web soon.
