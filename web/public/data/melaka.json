@@ -1,0 +1,263 @@
+{
+  "state": "melaka",
+  "label": "Melaka",
+  "frozenAtUtc": "2026-10-30T02:45:50Z",
+  "electionAfter": 2021,
+  "cutoff": 0.5,
+  "target": "opposition (Pakatan Harapan) wins the seat; BN and PN count together as \"no\"",
+  "csvSha256": "8e8044d5a687fdd5fa9daee4ce3683b811b19f352c7f6b2de5e9d75ffdb9e1ab",
+  "seats": [
+    {
+      "id": "N.01",
+      "name": "Kuala Linggi",
+      "probability": 0,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.02",
+      "name": "Tanjung Bidara",
+      "probability": 0,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.03",
+      "name": "Ayer Limau",
+      "probability": 0,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.04",
+      "name": "Lendu",
+      "probability": 0,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.05",
+      "name": "Taboh Naning",
+      "probability": 0,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.06",
+      "name": "Rembia",
+      "probability": 0,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.07",
+      "name": "Gadek",
+      "probability": 0,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.08",
+      "name": "Machap Jaya",
+      "probability": 0.4107,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.09",
+      "name": "Durian Tunggal",
+      "probability": 0.1693,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.10",
+      "name": "Asahan",
+      "probability": 0.1693,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.11",
+      "name": "Sungai Udang",
+      "probability": 0,
+      "harapan": false,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.12",
+      "name": "Pantai Kundor",
+      "probability": 0,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.13",
+      "name": "Paya Rumput",
+      "probability": 0.1693,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.14",
+      "name": "Kelebang",
+      "probability": 0.1693,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.15",
+      "name": "Pengkalan Batu",
+      "probability": 0.1693,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.16",
+      "name": "Ayer Keroh",
+      "probability": 0.6074,
+      "harapan": true,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.17",
+      "name": "Bukit Katil",
+      "probability": 0.3609,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.18",
+      "name": "Ayer Molek",
+      "probability": 0,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.19",
+      "name": "Kesidang",
+      "probability": 0.6074,
+      "harapan": true,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.20",
+      "name": "Kota Laksamana",
+      "probability": 0.9677,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.21",
+      "name": "Duyong",
+      "probability": 0.1693,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.22",
+      "name": "Bandar Hilir",
+      "probability": 0.9677,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.23",
+      "name": "Telok Mas",
+      "probability": 0.0975,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.24",
+      "name": "Bemban",
+      "probability": 0.1693,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.25",
+      "name": "Rim",
+      "probability": 0,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.26",
+      "name": "Serkam",
+      "probability": 0,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.27",
+      "name": "Merlimau",
+      "probability": 0,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.28",
+      "name": "Sungai Rambai",
+      "probability": 0,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    }
+  ]
+}

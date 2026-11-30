@@ -1,0 +1,22 @@
+{
+  "states": [
+    {
+      "id": "melaka",
+      "label": "Melaka",
+      "seats": 28,
+      "frozenAtUtc": "2026-10-30T02:45:50Z"
+    },
+    {
+      "id": "perak",
+      "label": "Perak",
+      "seats": 59,
+      "frozenAtUtc": "2026-10-30T02:45:55Z"
+    },
+    {
+      "id": "selangor",
+      "label": "Selangor",
+      "seats": 56,
+      "frozenAtUtc": "2026-10-30T02:45:35Z"
+    }
+  ]
+}
