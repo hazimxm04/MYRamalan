@@ -1,0 +1,515 @@
+{
+  "state": "selangor",
+  "label": "Selangor",
+  "frozenAtUtc": "2026-10-30T02:45:35Z",
+  "electionAfter": 2023,
+  "cutoff": 0.5,
+  "target": "opposition (Pakatan Harapan) wins the seat; BN and PN count together as \"no\"",
+  "csvSha256": "f8306c6b9366f3123bee87ea570285cdcb8e703cb319a56ae530827cd6c797f0",
+  "seats": [
+    {
+      "id": "N.01",
+      "name": "Sungai Air Tawar",
+      "probability": 0.1333,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.02",
+      "name": "Sabak",
+      "probability": 0.3112,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.03",
+      "name": "Sungai Panjang",
+      "probability": 0.1333,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.04",
+      "name": "Sekinchan",
+      "probability": 0.9677,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.05",
+      "name": "Hulu Bernam",
+      "probability": 0.3714,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.06",
+      "name": "Kuala Kubu Baharu",
+      "probability": 0.9032,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.07",
+      "name": "Batang Kali",
+      "probability": 0.2581,
+      "harapan": false,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.08",
+      "name": "Sungai Burong",
+      "probability": 0.1333,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.09",
+      "name": "Permatang",
+      "probability": 0.4742,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.10",
+      "name": "Bukit Melawati",
+      "probability": 0.4286,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.11",
+      "name": "Ijok",
+      "probability": 0.3748,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.12",
+      "name": "Jeram",
+      "probability": 0.1333,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.13",
+      "name": "Kuang",
+      "probability": 0.1333,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.14",
+      "name": "Rawang",
+      "probability": 0.9677,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.15",
+      "name": "Taman Templer",
+      "probability": 0.9032,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.16",
+      "name": "Sungai Tua",
+      "probability": 0.9677,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.17",
+      "name": "Gombak Setia",
+      "probability": 0.4516,
+      "harapan": false,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.18",
+      "name": "Hulu Kelang",
+      "probability": 0.4516,
+      "harapan": false,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.19",
+      "name": "Bukit Antarabangsa",
+      "probability": 0.9677,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.20",
+      "name": "Lembah Jaya",
+      "probability": 0.9677,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.21",
+      "name": "Pandan Indah",
+      "probability": 0.9677,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.22",
+      "name": "Teratai",
+      "probability": 0.9677,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.23",
+      "name": "Dusun Tua",
+      "probability": 0.3871,
+      "harapan": false,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.24",
+      "name": "Semenyih",
+      "probability": 0.2581,
+      "harapan": false,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.25",
+      "name": "Kajang",
+      "probability": 0.9677,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.26",
+      "name": "Sungai Ramal",
+      "probability": 0.4516,
+      "harapan": false,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.27",
+      "name": "Balakong",
+      "probability": 0.9677,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.28",
+      "name": "Seri Kembangan",
+      "probability": 0.9677,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.29",
+      "name": "Seri Serdang",
+      "probability": 0.9032,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.30",
+      "name": "Kinrara",
+      "probability": 0.9677,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.31",
+      "name": "Subang Jaya",
+      "probability": 0.9677,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.32",
+      "name": "Seri Setia",
+      "probability": 0.9677,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.33",
+      "name": "Taman Medan",
+      "probability": 0.4516,
+      "harapan": false,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.34",
+      "name": "Bukit Gasing",
+      "probability": 0.9677,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.35",
+      "name": "Kampung Tunku",
+      "probability": 0.9677,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.36",
+      "name": "Bandar Utama",
+      "probability": 0.9677,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.37",
+      "name": "Bukit Lanjan",
+      "probability": 0.9677,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.38",
+      "name": "Paya Jaras",
+      "probability": 0.3871,
+      "harapan": false,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.39",
+      "name": "Kota Damansara",
+      "probability": 0.8387,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.40",
+      "name": "Kota Anggerik",
+      "probability": 0.9677,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.41",
+      "name": "Batu Tiga",
+      "probability": 0.9677,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.42",
+      "name": "Meru",
+      "probability": 0.9677,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.43",
+      "name": "Sementa",
+      "probability": 0.2514,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.44",
+      "name": "Selat Klang",
+      "probability": 0.2797,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.45",
+      "name": "Bandar Baru Klang",
+      "probability": 0.9677,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.46",
+      "name": "Pelabuhan Klang",
+      "probability": 0.544,
+      "harapan": true,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.47",
+      "name": "Pandamaran",
+      "probability": 0.9677,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.48",
+      "name": "Sentosa",
+      "probability": 0.9677,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.49",
+      "name": "Sungai Kandis",
+      "probability": 0.4516,
+      "harapan": false,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.50",
+      "name": "Kota Kemuning",
+      "probability": 0.9677,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.51",
+      "name": "Sijangkang",
+      "probability": 0.4397,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.52",
+      "name": "Banting",
+      "probability": 0.9677,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.53",
+      "name": "Morib",
+      "probability": 0.3556,
+      "harapan": false,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.54",
+      "name": "Tanjong Sepat",
+      "probability": 0.8971,
+      "harapan": true,
+      "fallback": false,
+      "model": "calibrated_rf",
+      "sameAsLast": true
+    },
+    {
+      "id": "N.55",
+      "name": "Dengkil",
+      "probability": 0.2581,
+      "harapan": false,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": false
+    },
+    {
+      "id": "N.56",
+      "name": "Sungai Pelek",
+      "probability": 0.9032,
+      "harapan": true,
+      "fallback": true,
+      "model": "ensemble+base_rate(alpha=1.00)",
+      "sameAsLast": true
+    }
+  ]
+}
