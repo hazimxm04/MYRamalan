@@ -8,7 +8,8 @@ real 2026 state election results), an experimental **news sentiment scorer**, an
 
 Release: `v1.0` · Frozen forecasts (pre-registered, checksummed): tag `forecasts-2026-10-30`
 
-Live Website: https://myramalan.streamlit.app
+**Web app (React, under development):** https://hazimxm04.github.io/MYRamalan/
+**Full dashboard + analyst agent (Streamlit, may take ~30 s to wake):** https://myramalan.streamlit.app
 
 ---
 
