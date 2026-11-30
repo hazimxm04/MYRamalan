@@ -17,10 +17,12 @@ class Settings:
     DATA_DIR:   Path = ROOT / "data"
 
     # CORS
+    # Extra origins can be added with a comma-separated CORS_EXTRA_ORIGINS environment variable.
     CORS_ORIGINS: list = [
         "http://localhost:3000",
         "http://localhost:5173",
-        "https://yourdomain.com",
+        "https://hazimxm04.github.io",  # the React web app on GitHub Pages
+        *[o.strip() for o in os.getenv("CORS_EXTRA_ORIGINS", "").split(",") if o.strip()],
     ]
 
     # States

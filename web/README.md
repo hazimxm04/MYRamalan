@@ -39,6 +39,24 @@ web/public/data/<state>.json + index.json   (committed, read by the browser)
 - The CSV's `confidence` column is not shown. Every seat reads LOW (see `docs/` on confidence), so it carries no information.
 - "Fallback seat" is the `is_ood` flag: the model had not seen seats like it, so its number is mostly the seat's own history.
 
+## Optional: read from the API
+
+By default the app reads the committed files in `public/data/`. If `VITE_API_URL` is set when the site is built, it asks the
+FastAPI backend first (`GET /forecasts` and `GET /forecasts/{state}`) and **falls back to the static files** if the API is
+down, takes longer than 6 seconds (a free host asleep), or sends data that fails the checks. The footer of each forecast
+says which source was used.
+
+```bash
+# terminal 1, from the repository root
+uvicorn backend.app.main:app --port 8000
+# terminal 2
+cd web && cp .env.example .env.local && npm run dev
+```
+
+On GitHub Pages: add a repository **variable** called `API_URL` (Settings > Secrets and variables > Actions > Variables).
+`tests/test_forecasts_api.py` checks that the API and `public/data/*.json` give identical numbers, so the two sources cannot
+drift apart. The API only reads the frozen forecasts; it never changes them.
+
 ## Deploy (GitHub Pages)
 
 `.github/workflows/web.yml` tests and builds on every pull request that touches `web/` or `forecasts/`, and deploys when the
@@ -55,7 +73,8 @@ web/
     App.tsx           page, state selector, loading and error states
     SeatTable.tsx     sortable, searchable table
     SeatsChart.tsx    SVG bar chart (no chart library)
-    useForecast.ts    fetches and validates the JSON
+    useForecast.ts    React hook: loading, error and retry states
+    source.ts         API first, static files as the fallback (unit tested)
     lib.ts            summary, sort, filter, parsing (unit tested)
 ```
 

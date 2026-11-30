@@ -1,28 +1,17 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { parseForecast, parseIndex } from "./lib";
+import { loadData, type Source, type SourceConfig } from "./source";
 import type { Forecast, ForecastIndex } from "./types";
 
 export type Load<T> =
   | { status: "loading" }
   | { status: "error"; message: string }
-  | { status: "ready"; data: T };
+  | { status: "ready"; data: T; source: Source };
 
-// BASE_URL is "./" in the build, so the same files work on GitHub Pages, Vercel or a local preview.
-async function getJson(file: string, signal: AbortSignal): Promise<unknown> {
-  let res: Response;
-  try {
-    res = await fetch(`${import.meta.env.BASE_URL}data/${file}`, { signal });
-  } catch (err) {
-    if (signal.aborted) throw err;
-    throw new Error("Could not reach the data files. Check your connection and try again.");
-  }
-  if (!res.ok) throw new Error(`Could not load ${file} (HTTP ${res.status}).`);
-  try {
-    return await res.json();
-  } catch {
-    throw new Error(`${file} is not valid JSON.`);
-  }
-}
+const config = (): SourceConfig => ({
+  apiUrl: (import.meta.env.VITE_API_URL as string | undefined) || undefined,
+  baseUrl: import.meta.env.BASE_URL, // "./" in the build, so the same files work on GitHub Pages, Vercel or a local preview
+});
 
 function useJson<T>(file: string | null, parse: (json: unknown) => T): { state: Load<T>; retry: () => void } {
   const [state, setState] = useState<Load<T>>({ status: "loading" });
@@ -34,15 +23,8 @@ function useJson<T>(file: string | null, parse: (json: unknown) => T): { state: 
     if (file === null) return;
     const controller = new AbortController();
     setState({ status: "loading" });
-    getJson(file, controller.signal)
-      .then((json) => {
-        try {
-          setState({ status: "ready", data: parseRef.current(json) });
-        } catch (err) {
-          const why = err instanceof Error ? err.message : "unknown problem";
-          throw new Error(`${file} looks damaged (${why}).`);
-        }
-      })
+    loadData(file, parseRef.current, controller.signal, config())
+      .then(({ data, source }) => setState({ status: "ready", data, source }))
       .catch((err: unknown) => {
         if (controller.signal.aborted) return; // the user switched state; ignore the old request
         const message = err instanceof Error ? err.message : "Something went wrong.";
